@@ -1,6 +1,6 @@
 Week 1: Plan meeting times. Start dev.
 
-Week 2: Deployed to AWS. Demo completed with basic functionality.
+Week 2: Deploy to AWS. Complete demo with basic functionality.
 
 Week 3: Demo to clients and get feedback.
 

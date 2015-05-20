@@ -1,7 +1,7 @@
 The libraries I used in development are:
 
 web.py - this is the server library, website is www.webpy.org  
-sqlite - the database library, website is www.sqlite.org
+sqlite - the database library, website is www.sqlite.org  
 purecss - this is the css library, website is www.purecss.io  
 jquery - general javascript library, website is www.jquery.com   
 mathjax - javascript library that creates the math display in the browser www.mathjax.org

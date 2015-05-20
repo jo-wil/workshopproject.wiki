@@ -1,11 +1,11 @@
 The libraries I used in development are:
 
-web.py - this is the server library, website is webpy.org
-purecss - this is the css library, website is purecss.io
-jquery - general javascript library, website is jquery.com 
+web.py - this is the server library, website is www.webpy.org  
+purecss - this is the css library, website is www.purecss.io  
+jquery - general javascript library, website is www.jquery.com   
 mathjax - javascript library that creates the math display in the browser www.mathjax.org
 
-I will now go through each file explaining what it does:
+I will now go through each file explaining what it does:  
 (PLEASE LOOK AT THE SOURCE TO FIND OUT HOW THESE ARE DONE)
 
 server.py - the main file for the server side of the program, uses a REST design provided by web.py

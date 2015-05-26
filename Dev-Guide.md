@@ -1,12 +1,4 @@
-The libraries I used in development are:
-
-web.py - this is the server library, www.webpy.org  
-sqlite - the database library, www.sqlite.org  
-purecss - this is the css library, www.purecss.io  
-jquery - general javascript library, www.jquery.com   
-mathjax - javascript library that creates the math display in the browser www.mathjax.org
-
-I will now go through each file explaining what it does:  
+I will go through each file explaining what it does:  
 (PLEASE LOOK AT THE SOURCE TO FIND OUT HOW THESE ARE DONE)
 
 server.py - the main file for the server side of the program, uses a REST design provided by web.py
@@ -22,3 +14,12 @@ templates/admin.html - runs the ability to insert problems in the database from 
 static/styles/style.css - a few css rules to help out 
 
 static/scripts/script.js - this is the file that drives the entire front-end experience, it creates all the content an allows the user to interact with the page, its design is each column is an object and each of these has an interal listener object. If you want to make changes to the font-end experience, they will go in this file.
+
+The libraries I used in development are:
+
+web.py - this is the server library, www.webpy.org  
+sqlite - the database library, www.sqlite.org  
+purecss - this is the css library, www.purecss.io  
+jquery - general javascript library, www.jquery.com   
+mathjax - javascript library that creates the math display in the browser www.mathjax.org
+

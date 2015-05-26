@@ -22,6 +22,3 @@ templates/admin.html - runs the ability to insert problems in the database from 
 static/styles/style.css - a few css rules to help out 
 
 static/scripts/script.js - this is the file that drives the entire front-end experience, it creates all the content an allows the user to interact with the page, its design is each column is an object and each of these has an interal listener object. If you want to make changes to the font-end experience, they will go in this file.
-
-Descriptions of the inner workings of these files can be found in the comments.
-

@@ -1,5 +1,4 @@
 I will go through each file explaining what it does:  
-(PLEASE LOOK AT THE SOURCE TO FIND OUT HOW THESE ARE DONE)
 
 server.py - the main file for the server side of the program, uses a REST design provided by web.py
 

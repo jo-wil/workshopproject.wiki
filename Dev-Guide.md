@@ -1,18 +1,18 @@
 I will go through each file explaining what it does:  
 
-server.py - the main file for the server side of the program, uses a REST design provided by web.py
+server.py - The main file for the server side of the program, uses a REST design provided by web.py.
 
-database.py - provides the interface to the sqlite database, simple implementation allowing for the abstraction of selecting and inserting
+database.py - Provides the interface to the sqlite database, simple implementation allowing for the abstraction of selecting and inserting.
 
-worksheet.py - generates the pdf for the user to view, calls pdflatex worksheet using the subprocess module
+worksheet.py - Generates the pdf for the user to view, calls pdflatex worksheet using the subprocess module.
 
-templates/index.html - basic html page for the site, since most of the content is created by js this file is small and uninteresting
+templates/index.html - Basic html page for the site, since most of the content is created by js this file is small and uninteresting.
 
-templates/admin.html - runs the ability to insert problems in the database from the web
+templates/admin.html - Runs the ability to insert problems in the database from the web.
 
-static/styles/style.css - a few css rules to help out 
+static/styles/style.css - A few css rules to help out. 
 
-static/scripts/script.js - this is the file that drives the entire front-end experience, it creates all the content an allows the user to interact with the page, its design is each column is an object and each of these has an internal listener object that handles all of the interaction with the page. 
+static/scripts/script.js - This is the file that drives the entire front-end experience, it creates all the content and allows the user to interact with the page. Its design is each column is an object and each of these has an internal listener object that handles all of the interaction with the page. 
 
 The libraries I used in development are:
 
